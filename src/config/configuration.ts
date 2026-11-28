@@ -1,4 +1,4 @@
-import { readDockerSecret } from 'src/security/readSecrets';
+import { readDockerSecret } from 'src/config/readSecrets';
 
 export default () => ({
   appPort: parseInt(process.env.PORT || '8081', 10),
